@@ -7,4 +7,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0709-to-lower-case](https://github.com/anshbhaardwaj/Leetcode-CPP/tree/master/0709-to-lower-case) |
+## Math
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/anshbhaardwaj/Leetcode-CPP/tree/master/0231-power-of-two) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/anshbhaardwaj/Leetcode-CPP/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/anshbhaardwaj/Leetcode-CPP/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
